@@ -6,7 +6,11 @@ It covers what seed saving is, why it matters, how to take and donate seeds at H
 
 ## Files
 
-- `index.html`: the whole site in one file (styles and script included).
+- `index.html`: home page with tiles linking to each section.
+- `what.html`, `why.html`, `visit.html`, `grow.html`, `stories.html`, `resources.html`, `sources.html`: one page per section.
+- `gallery.html`: photos and guest book thank-you notes.
+- `style.css`: shared styles for every page.
+- `images/`: photos, resized for the web with camera data removed.
 
 ## View it
 

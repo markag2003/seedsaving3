@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resources · Hosmer Seed Library</title>
+<meta name="description" content="How to take, grow, save and share seeds at the Hosmer Seed Library in South Minneapolis.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+<header><nav class="nav" aria-label="Site">
+  <a class="brand" href="index.html">Hosmer Seed Library</a>
+  <div class="links"><a href="what.html">What is it?</a><a href="why.html">Why it matters</a><a href="visit.html">Visit Hosmer</a><a href="grow.html">How to grow</a><a href="stories.html">Stories</a><a href="gallery.html">Gallery</a><a href="resources.html" aria-current="page">Resources</a><a href="sources.html">Sources</a></div>
+</nav></header>
+
+<div class="crumb"><div class="in"><a href="index.html">Home</a><span aria-hidden="true">›</span><span>Resources</span></div></div>
+
+<section class="band" id="resources">
+  <div class="in">
+    <h1 class="ph">More resources</h1>
+    <p class="lead">Seeds are just the start. These programs help neighbors in the Central and Bryant neighborhoods grow and access food.</p>
+    <div class="pair"><figure class="shot"><a class="zoom" href="images/community-resources.jpg" data-cap="The community resources table at Hosmer."><img src="images/community-resources.jpg" alt="A table of community resource brochures at Hosmer Library" loading="lazy" style="object-position:center"></a><figcaption>The community resources table at Hosmer.</figcaption></figure><figure class="shot"><a class="zoom" href="images/gardener-flyer.jpg" data-cap="Plant-Grow-Share&#x27;s Beginning Gardener Program, with English and Spanish interpretation."><img src="images/gardener-flyer.jpg" alt="Flyer for Plant-Grow-Share&#x27;s Beginning Gardener Program" loading="lazy" style="object-position:center 40%"></a><figcaption>Plant-Grow-Share's Beginning Gardener Program, with English and Spanish interpretation.</figcaption></figure></div>
+    <div class="cards">
+      <div class="card"><span class="tag">Learn</span><h3>Gardening classes</h3><ul><li>Monthly Beginning Gardener classes from Plant-Grow-Share, sponsored by Hosmer Library and the Minneapolis Health Department.</li><li>One-on-one mentoring for first-time growers.</li><li>Growing zines in the seed library. Try making your own to share what you learned.</li></ul></div>
+      <div class="card"><span class="tag">Grow</span><h3>Find garden space</h3><ul><li>Help finding a plot through the City's Garden Lease Program (sign-ups January to April).</li><li>Park Board community gardens and group gardening.</li><li>Connections with neighbors willing to share land.</li></ul></div>
+      <div class="card"><span class="tag">Eat</span><h3>Food access</h3><ul><li>Plant-Grow-Share food distributions every other week, June through October.</li><li>Food shelves and other distributions listed on the <a href="https://thecentralneighborhood.com/plant-grow-share">Plant-Grow-Share page</a>.</li><li><a href="https://hclib.bibliocommons.com/v2/events?types=56f9a278414af7d259046a97">Library home and garden events</a>.</li></ul></div>
+    </div>
+    <div class="box" style="margin-top:28px">
+      <h3>Contact CANDO / Plant-Grow-Share</h3>
+      <p style="margin:0">3400 Park Avenue S, Minneapolis, MN 55407 (inside Park Avenue United Methodist Church) · Phone 651-420-8100 · growfood@thecentralneighborhood.com · <a href="https://thecentralneighborhood.com/plant-grow-share">thecentralneighborhood.com</a></p>
+    </div>
+  </div>
+</section>
+
+<div class="next"><a href="sources.html">Next: Sources →</a></div>
+<footer class="sitefoot"><div class="in"><nav aria-label="Footer"><a href="index.html">Home</a><a href="what.html">What is it?</a><a href="why.html">Why it matters</a><a href="visit.html">Visit Hosmer</a><a href="grow.html">How to grow</a><a href="stories.html">Stories</a><a href="gallery.html">Gallery</a><a href="resources.html">Resources</a><a href="sources.html">Sources</a></nav>
+<p style="margin:0">Created by students in partnership with CANDO / Plant-Grow-Share and the Hosmer Seed Library. <a class="footaddr" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hosmer+Library%2C+347+E+36th+St%2C+Minneapolis%2C+MN+55408" target="_blank" rel="noopener">Hosmer Library, 347 E. 36th St., Minneapolis, MN 55408</a>. Take what you need, and share what you can.</p></div></footer>
+<dialog class="lb" id="lb" aria-label="Photo"><button type="button" id="lbx" aria-label="Close">×</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+<script>
+{const d=document.getElementById('lb'),i=document.getElementById('lbi'),c=document.getElementById('lbc');
+document.addEventListener('click',e=>{const a=e.target.closest('a.zoom');if(!a||!d.showModal)return;e.preventDefault();i.src=a.getAttribute('href');i.alt=a.querySelector('img').alt;c.innerHTML=a.dataset.cap||'';d.showModal()});
+document.getElementById('lbx').addEventListener('click',()=>d.close());
+d.addEventListener('click',e=>{if(e.target===d)d.close()});}
+</script>
+</body>
+</html>
