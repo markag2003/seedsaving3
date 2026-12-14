@@ -221,6 +221,17 @@ dialog.lb img{display:block;max-width:100%;max-height:82vh;margin:auto;border:3p
 dialog.lb p{color:#fff;font-weight:600;text-align:center;margin:12px auto 0}
 dialog.lb button{position:absolute;top:8px;right:8px;min-width:44px;min-height:44px;font:800 22px "Libre Franklin",sans-serif;background:#f2a900;border:2px solid #18231b;cursor:pointer}
 
+/* class projects */
+.projgrid{display:grid;gap:28px;margin-top:28px}
+.proj{display:flex;flex-wrap:wrap;gap:28px;align-items:center;background:var(--paper);border:3px solid var(--ink);border-radius:6px;padding:24px}
+.proj video{flex:0 0 auto;width:min(320px,100%);aspect-ratio:9/16;background:#000;border-radius:4px;border:2px solid var(--ink)}
+.projtxt{flex:1 1 300px;max-width:60ch}
+.projtxt h2{margin:6px 0 12px}
+.kind{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#2b7a8c}
+.byline{font-weight:800;color:var(--soft)}
+.proj.soon{display:block;border-style:dashed;background:#fff;text-align:center;padding:28px}
+.proj.soon p{margin:6px auto 0}
+
 /* seed pages */
 .seedpage{padding:clamp(28px,4vw,44px) max(5vw,16px) clamp(48px,6vw,80px)}
 .seedpage section{margin-top:clamp(44px,6vw,64px)}
